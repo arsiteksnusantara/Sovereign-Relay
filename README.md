@@ -6,7 +6,6 @@
 
 > **Imperial Command Console** — A 2D retro-futuristic space grand-strategy simulation centered on subspace communication latency, relay network engineering, modular ship design, and galactic politics.
 
-Built natively for Windows (32-bit) using **Free Pascal / Lazarus**, **BGRABitmap**, **SQLite3**, and **BASS Audio**.
 
 
 
@@ -45,6 +44,20 @@ In **Sovereign Relay**, distance is your greatest adversary. Orders sent to fron
 | **Audio Engine** | BASS Audio Library (`bass.dll` + `bass.pas`) |
 | **Data Config** | JSON (`fpjson` / `jsonparser`) |
 | **Target Platform** | Windows 32-bit (`win32` / `i386`) |
+
+## BUILDING FROM SOURCE
+
+1. Ensure **Lazarus IDE** and the **Free Pascal Compiler (FPC)** are installed.
+2. Open `MatchDayMind2D.lpi` in Lazarus.
+3. Verify all units (including `uAssetManager` and `uFrmDataEditor`) are registered in the project.
+4. Select **Run → Cleanup and Build** (`Shift + F9`), or press **Run** (`F9`).
+
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
+
 
 ## License
 
