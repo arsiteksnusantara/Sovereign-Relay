@@ -48,9 +48,8 @@ In **Sovereign Relay**, distance is your greatest adversary. Orders sent to fron
 ## BUILDING FROM SOURCE
 
 1. Ensure **Lazarus IDE** and the **Free Pascal Compiler (FPC)** are installed.
-2. Open `MatchDayMind2D.lpi` in Lazarus.
-3. Verify all units (including `uAssetManager` and `uFrmDataEditor`) are registered in the project.
-4. Select **Run → Cleanup and Build** (`Shift + F9`), or press **Run** (`F9`).
+2. Open `SovereignRelay.lpi` in Lazarus.
+3. Select **Run → Cleanup and Build** (`Shift + F9`), or press **Run** (`F9`).
 
 
 ## License
@@ -59,10 +58,6 @@ This project is licensed under the GNU General Public License v3.0 — see the [
 *(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
 
 
-## License
-
-This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
-*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
 
 
 
