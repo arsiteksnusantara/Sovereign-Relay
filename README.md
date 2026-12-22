@@ -46,5 +46,10 @@ In **Sovereign Relay**, distance is your greatest adversary. Orders sent to fron
 | **Data Config** | JSON (`fpjson` / `jsonparser`) |
 | **Target Platform** | Windows 32-bit (`win32` / `i386`) |
 
+## License
+
+This project is licensed under the GNU General Public License v3.0 — see the [LICENSE](LICENSE) file for details.  
+*(Note: `BASS` audio library is subject to its own licensing terms by Un4seen Developments.)*
+
 
 
