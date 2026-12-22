@@ -1,4 +1,8 @@
 # SOVEREIGN RELAY
+![Lazarus Supported](https://img.shields.io/badge/Lazarus-Supported-blue.svg)
+![FPC Supported](https://img.shields.io/badge/FPC-Supported-yellow.svg)
+![BGRABitmap](https://img.shields.io/badge/Dependency-BGRABitmap-brightgreen.svg)
+
 
 > **Imperial Command Console** — A 2D retro-futuristic space grand-strategy simulation centered on subspace communication latency, relay network engineering, modular ship design, and galactic politics.
 
