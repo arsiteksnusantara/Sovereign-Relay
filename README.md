@@ -8,13 +8,13 @@
 
 Built natively for Windows (32-bit) using **Free Pascal / Lazarus**, **BGRABitmap**, **SQLite3**, and **BASS Audio**.
 
----
+
 
 ## Overview
 
 In **Sovereign Relay**, distance is your greatest adversary. Orders sent to frontier star systems and fleets do not arrive instantaneously—they travel through your **Subspace Relay Network**. Expand your relay coverage to minimize command latency (`T-0 SYNC`), manage sector governors and executive directives, design custom warships on a 2D engineering grid, and leverage political capital in the Galactic Senate.
 
----
+
 
 ## Key Features
 
@@ -33,7 +33,7 @@ In **Sovereign Relay**, distance is your greatest adversary. Orders sent to fron
 - **Full SQLite3 Persistence**  
   Transactional save/load system with turn-by-turn history snapshots and JSON-driven static game data.
 
----
+
 
 ## Tech Stack
 
@@ -46,5 +46,5 @@ In **Sovereign Relay**, distance is your greatest adversary. Orders sent to fron
 | **Data Config** | JSON (`fpjson` / `jsonparser`) |
 | **Target Platform** | Windows 32-bit (`win32` / `i386`) |
 
----
+
 
