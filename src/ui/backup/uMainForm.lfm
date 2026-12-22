@@ -1,0 +1,73 @@
+object MainForm: TMainForm
+  Left = 120
+  Height = 768
+  Top = 80
+  Width = 1366
+  Caption = 'IMPERIAL COMMAND CONSOLE'
+  ClientHeight = 749
+  ClientWidth = 1366
+  Color = 1117704
+  Constraints.MinHeight = 720
+  Constraints.MinWidth = 1280
+  DoubleBuffered = True
+  KeyPreview = True
+  Menu = MainMenu1
+  ParentDoubleBuffered = False
+  Position = poScreenCenter
+  LCLVersion = '4.8.0.0'
+  WindowState = wsMaximized
+  OnCloseQuery = FormCloseQuery
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  OnResize = FormResize
+  object pbCanvas: TPaintBox
+    Left = 0
+    Height = 749
+    Top = 0
+    Width = 1366
+    Align = alClient
+    OnDblClick = pbCanvasDblClick
+    OnMouseDown = pbCanvasMouseDown
+    OnMouseMove = pbCanvasMouseMove
+    OnMouseUp = pbCanvasMouseUp
+    OnMouseWheel = pbCanvasMouseWheel
+    OnPaint = pbCanvasPaint
+  end
+  object tmrLoop: TTimer
+    Enabled = False
+    Interval = 33
+    OnTimer = tmrLoopTimer
+    Left = 24
+    Top = 24
+  end
+  object MainMenu1: TMainMenu
+    Left = 467
+    Top = 439
+    object MenuItem1: TMenuItem
+      Caption = 'Application'
+      object mnTerminate: TMenuItem
+        Caption = 'Exit'
+        OnClick = mnTerminateClick
+      end
+    end
+    object MenuItem2: TMenuItem
+      Caption = 'Help'
+      object MenuItem3: TMenuItem
+        Caption = 'Tutorial ID'
+        OnClick = MenuItem3Click
+      end
+      object mnHelp: TMenuItem
+        Caption = 'Tutorial EN'
+        OnClick = mnHelpClick
+      end
+      object Separator1: TMenuItem
+        Caption = '-'
+      end
+      object mnAbout: TMenuItem
+        Caption = 'About Me'
+        OnClick = mnAboutClick
+      end
+    end
+  end
+end
