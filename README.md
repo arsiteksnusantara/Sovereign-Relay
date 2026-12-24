@@ -7,7 +7,7 @@
 > **Imperial Command Console** — A 2D retro-futuristic space grand-strategy simulation centered on subspace communication latency, relay network engineering, modular ship design, and galactic politics.
 
 
-<img width="955" height="497" alt="image" src="https://github.com/user-attachments/assets/281abc35-0423-4b42-a04b-76285f891198" />
+<img width="1355" height="676" alt="souver" src="https://github.com/user-attachments/assets/90f3502b-3036-4ac5-a7b4-32ce67658ab0" />
 
 
 ## Overview
