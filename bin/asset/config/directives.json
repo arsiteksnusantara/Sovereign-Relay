@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "game": "Sovereign Relay"
+  },
+  "directives": [
+    {
+      "id": "dir_war_mobilization",
+      "code": "DIR-WAR",
+      "name": "WAR MOBILIZATION",
+      "short_summary": "+80% Alloy, -15% Loyalty",
+      "description": "Redirects civilian industry to heavy shipyard foundries and alloy smelters. Drains treasury reserves and strains planetary stability.",
+      "command_cost": 2,
+      "credits_upkeep": 45,
+      "on_enact": {
+        "loyalty_delta": -15.0,
+        "corruption_delta": 0.0
+      },
+      "effects": {
+        "credits_mult": 0.85,
+        "credits_flat": 0,
+        "alloy_mult": 1.80,
+        "research_mult": 0.85,
+        "ship_build_speed_mult": 1.35,
+        "orbital_defense_mult": 1.10,
+        "relay_integrity_bonus": 0,
+        "espionage_vulnerability": 0.0,
+        "loyalty_delta": -2.0,
+        "corruption_delta": 1.0
+      },
+      "ideology_affinity": {
+        "Militarist": 2.5,
+        "Technocrat": -1.5,
+        "Mercantilist": -2.5,
+        "Autonomist": -3.0
+      }
+    },
+    {
+      "id": "dir_scientific_autonomy",
+      "code": "DIR-SCI",
+      "name": "SCIENTIFIC AUTONOMY",
+      "short_summary": "+50% Research",
+      "description": "Grants unrestricted research funding and academic freedom across sector laboratories, increasing data throughput at the cost of counter-intelligence security.",
+      "command_cost": 1,
+      "credits_upkeep": 30,
+      "on_enact": {
+        "loyalty_delta": 5.0,
+        "corruption_delta": 0.0
+      },
+      "effects": {
+        "credits_mult": 0.95,
+        "credits_flat": 0,
+        "alloy_mult": 0.95,
+        "research_mult": 1.50,
+        "ship_build_speed_mult": 1.00,
+        "orbital_defense_mult": 0.90,
+        "relay_integrity_bonus": 10,
+        "espionage_vulnerability": 0.25,
+        "loyalty_delta": 1.0,
+        "corruption_delta": 0.5
+      },
+      "ideology_affinity": {
+        "Militarist": -1.0,
+        "Technocrat": 3.0,
+        "Mercantilist": 0.5,
+        "Autonomist": 1.5
+      }
+    },
+    {
+      "id": "dir_fiscal_extraction",
+      "code": "DIR-TAX",
+      "name": "FISCAL EXTRACTION",
+      "short_summary": "+120 Credits, +5% Corruption",
+      "description": "Enforces aggressive imperial tariffs and resource quotas to maximize immediate credit revenue, fueling local resentment and administrative graft.",
+      "command_cost": 1,
+      "credits_upkeep": 0,
+      "on_enact": {
+        "loyalty_delta": -8.0,
+        "corruption_delta": 5.0
+      },
+      "effects": {
+        "credits_mult": 1.20,
+        "credits_flat": 120,
+        "alloy_mult": 0.90,
+        "research_mult": 0.90,
+        "ship_build_speed_mult": 0.90,
+        "orbital_defense_mult": 0.95,
+        "relay_integrity_bonus": 0,
+        "espionage_vulnerability": 0.10,
+        "loyalty_delta": -2.5,
+        "corruption_delta": 5.0
+      },
+      "ideology_affinity": {
+        "Militarist": -1.5,
+        "Technocrat": -1.0,
+        "Mercantilist": 2.0,
+        "Autonomist": -3.5
+      }
+    },
+    {
+      "id": "dir_fortification",
+      "code": "DIR-DEF",
+      "name": "FORTIFICATION",
+      "short_summary": "+40% Orbital Defense",
+      "description": "Hardens planetary defense batteries and reinforces local subspace relay transceivers against enemy raids and signal jamming.",
+      "command_cost": 1,
+      "credits_upkeep": 35,
+      "on_enact": {
+        "loyalty_delta": 2.0,
+        "corruption_delta": -2.0
+      },
+      "effects": {
+        "credits_mult": 0.95,
+        "credits_flat": 0,
+        "alloy_mult": 0.90,
+        "research_mult": 0.95,
+        "ship_build_speed_mult": 1.00,
+        "orbital_defense_mult": 1.40,
+        "relay_integrity_bonus": 25,
+        "espionage_vulnerability": -0.20,
+        "loyalty_delta": 0.5,
+        "corruption_delta": -1.0
+      },
+      "ideology_affinity": {
+        "Militarist": 1.5,
+        "Technocrat": 0.0,
+        "Mercantilist": 0.5,
+        "Autonomist": -0.5
+      }
+    }
+  ]
+}
+

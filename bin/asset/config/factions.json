@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "game": "Sovereign Relay",
+    "mvp_faction_count": 3
+  },
+  "factions": [
+    {
+      "id": "terran_directorate",
+      "code": "TSD",
+      "name": "Terran Sovereign Directorate",
+      "short_name": "Terran Directorate",
+      "is_player_default": true,
+      "color_primary": "#38BDF8",
+      "color_secondary": "#0E202E",
+      "ideology": "Techno-Centralist",
+      "personality": "Balanced",
+      "leader_title": "Grand Chancellor",
+      "leader_name": "A. Vance",
+      "core_world_name": "Solis Prime",
+      "description": "Centralized interstellar authority relying on high-bandwidth subspace relays, disciplined naval doctrine, and executive sector mandates.",
+      "starting_resources": {
+        "credits": 1200,
+        "alloy": 450,
+        "research": 150,
+        "command_capacity": 12,
+        "leverage": 50
+      },
+      "modifiers": {
+        "credits_mult": 1.0,
+        "alloy_mult": 1.0,
+        "research_mult": 1.05,
+        "ship_maintenance_mult": 1.0,
+        "relay_range_bonus": 1,
+        "governor_loyalty_drift": 0.0
+      },
+      "ai_profile": {
+        "weight_aggression": 0.50,
+        "weight_expansion": 0.65,
+        "weight_economy": 0.60,
+        "weight_senate": 0.60,
+        "weight_espionage": 0.50,
+        "preferred_weapon": "Beam",
+        "preferred_defense": "Shield",
+        "preferred_doctrine": "DefensiveScreen"
+      },
+      "starting_techs": [
+        "tech_subspace_relay_1",
+        "tech_hull_corvette",
+        "tech_weapon_kinetic_1",
+        "tech_defense_armor_1"
+      ]
+    },
+    {
+      "id": "faction_k7",
+      "code": "K7H",
+      "name": "K-7 Strike Hegemony",
+      "short_name": "Faction K-7",
+      "is_player_default": false,
+      "color_primary": "#EF4444",
+      "color_secondary": "#261116",
+      "ideology": "Militarist",
+      "personality": "Militarist",
+      "leader_title": "Supreme Warlord",
+      "leader_name": "Kaelen Vor",
+      "core_world_name": "Bastion K-7",
+      "description": "Expansionist military junta specializing in rapid kinetic strike fleets, forward outposts, and targeted sabotage of enemy relay networks.",
+      "starting_resources": {
+        "credits": 1000,
+        "alloy": 650,
+        "research": 100,
+        "command_capacity": 14,
+        "leverage": 30
+      },
+      "modifiers": {
+        "credits_mult": 0.90,
+        "alloy_mult": 1.20,
+        "research_mult": 0.90,
+        "ship_maintenance_mult": 0.85,
+        "relay_range_bonus": 0,
+        "governor_loyalty_drift": -0.5
+      },
+      "ai_profile": {
+        "weight_aggression": 0.88,
+        "weight_expansion": 0.75,
+        "weight_economy": 0.45,
+        "weight_senate": 0.30,
+        "weight_espionage": 0.65,
+        "preferred_weapon": "Kinetic",
+        "preferred_defense": "Armor",
+        "preferred_doctrine": "RelayRaider"
+      },
+      "starting_techs": [
+        "tech_subspace_relay_1",
+        "tech_hull_corvette",
+        "tech_weapon_kinetic_1",
+        "tech_defense_armor_1"
+      ]
+    },
+    {
+      "id": "aurelian_syndicate",
+      "code": "ATS",
+      "name": "Aurelian Trade Syndicate",
+      "short_name": "Aurelian Syndicate",
+      "is_player_default": false,
+      "color_primary": "#F59E0B",
+      "color_secondary": "#261C11",
+      "ideology": "Mercantilist",
+      "personality": "Mercantilist",
+      "leader_title": "High Director",
+      "leader_name": "Sera Solis-Vane",
+      "core_world_name": "Aurelia Prime",
+      "description": "Wealthy corporate oligarchy that dominates the Galactic Senate through political leverage, proxy funding, and long-range missile deterrence.",
+      "starting_resources": {
+        "credits": 1800,
+        "alloy": 350,
+        "research": 140,
+        "command_capacity": 12,
+        "leverage": 95
+      },
+      "modifiers": {
+        "credits_mult": 1.25,
+        "alloy_mult": 0.90,
+        "research_mult": 1.05,
+        "ship_maintenance_mult": 1.10,
+        "relay_range_bonus": 0,
+        "governor_loyalty_drift": 0.5
+      },
+      "ai_profile": {
+        "weight_aggression": 0.32,
+        "weight_expansion": 0.55,
+        "weight_economy": 0.90,
+        "weight_senate": 0.92,
+        "weight_espionage": 0.80,
+        "preferred_weapon": "Missile",
+        "preferred_defense": "PointDefense",
+        "preferred_doctrine": "LongRangeBarrage"
+      },
+      "starting_techs": [
+        "tech_subspace_relay_1",
+        "tech_hull_corvette",
+        "tech_weapon_missile_1",
+        "tech_defense_pd_1"
+      ]
+    }
+  ]
+}
+

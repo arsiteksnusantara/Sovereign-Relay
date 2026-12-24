@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "game": "Sovereign Relay"
+  },
+  "branches": [
+    {
+      "id": "Subspace",
+      "name": "SUBSPACE & COMMAND",
+      "color": "#38BDF8"
+    },
+    {
+      "id": "Hulls",
+      "name": "NAVAL ARCHITECTURE",
+      "color": "#22C55E"
+    },
+    {
+      "id": "Weapons",
+      "name": "ORDNANCE & DIRECTED ENERGY",
+      "color": "#EF4444"
+    },
+    {
+      "id": "Systems",
+      "name": "DEFENSE & PROPULSION",
+      "color": "#F59E0B"
+    }
+  ],
+  "technologies": [
+    {
+      "id": "tech_subspace_relay_1",
+      "code": "SUB-1",
+      "name": "Subspace Carrier Modulation",
+      "branch": "Subspace",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 1 },
+      "research_cost": 100,
+      "description": "Establishes foundational subspace relay beacons and shipboard transceivers for interstellar telemetry.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_util_transceiver_1"],
+        "modifiers": {
+          "relay_range_bonus": 0,
+          "command_capacity_bonus": 0,
+          "leverage_per_turn": 0,
+          "quantum_relay_unlocked": false
+        }
+      }
+    },
+    {
+      "id": "tech_subspace_relay_2",
+      "code": "SUB-2",
+      "name": "Phased Tachyon Amplifiers",
+      "branch": "Subspace",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 1 },
+      "research_cost": 320,
+      "description": "Extends relay transmission radius across star lanes and strengthens signal resistance against nebula interference.",
+      "prerequisites": ["tech_subspace_relay_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": [],
+        "modifiers": {
+          "relay_range_bonus": 1,
+          "command_capacity_bonus": 2,
+          "leverage_per_turn": 0,
+          "quantum_relay_unlocked": false
+        }
+      }
+    },
+    {
+      "id": "tech_command_doctrine",
+      "code": "CMD-1",
+      "name": "Centralized Telemetry Protocol",
+      "branch": "Subspace",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 2 },
+      "research_cost": 280,
+      "description": "Streamlines executive directive encryption and diplomatic intelligence synthesis across outer sectors.",
+      "prerequisites": ["tech_subspace_relay_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": [],
+        "modifiers": {
+          "relay_range_bonus": 0,
+          "command_capacity_bonus": 4,
+          "leverage_per_turn": 5,
+          "quantum_relay_unlocked": false
+        }
+      }
+    },
+    {
+      "id": "tech_quantum_relay",
+      "code": "SUB-3",
+      "name": "Quantum Entanglement Relay",
+      "branch": "Subspace",
+      "tier": 4,
+      "grid_pos": { "col": 4, "row": 1 },
+      "research_cost": 1200,
+      "description": "Eliminates subspace communication latency within relay coverage and enables Network Dominance hegemony.",
+      "prerequisites": ["tech_subspace_relay_2", "tech_utility_reactor_2"],
+      "unlocks": {
+        "hulls": [],
+        "components": [],
+        "modifiers": {
+          "relay_range_bonus": 2,
+          "command_capacity_bonus": 6,
+          "leverage_per_turn": 10,
+          "quantum_relay_unlocked": true
+        }
+      }
+    },
+    {
+      "id": "tech_hull_corvette",
+      "code": "HUL-1",
+      "name": "Modular Escort Framing",
+      "branch": "Hulls",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 3 },
+      "research_cost": 100,
+      "description": "Standardizes Corvette hulls along with baseline fission reactors, droplet radiators, and ion thrusters.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": ["hull_corvette"],
+        "components": [
+          "comp_util_reactor_1",
+          "comp_util_radiator_1",
+          "comp_util_thruster_1"
+        ],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_hull_frigate",
+      "code": "HUL-2",
+      "name": "Reinforced Patrol Bulkheads",
+      "branch": "Hulls",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 3 },
+      "research_cost": 300,
+      "description": "Expands drydock assembly gantries to construct multi-role Frigate hulls for sector interdiction.",
+      "prerequisites": ["tech_hull_corvette"],
+      "unlocks": {
+        "hulls": ["hull_frigate"],
+        "components": [],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_hull_cruiser",
+      "code": "HUL-3",
+      "name": "Capital Keel Stress-Welding",
+      "branch": "Hulls",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 3 },
+      "research_cost": 700,
+      "description": "Enables heavy Cruiser line warships capable of housing high-output reactors and multi-slot weapon batteries.",
+      "prerequisites": ["tech_hull_frigate", "tech_utility_reactor_2"],
+      "unlocks": {
+        "hulls": ["hull_cruiser"],
+        "components": [],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_hull_dreadnought",
+      "code": "HUL-4",
+      "name": "Orbital Super-Dockyards",
+      "branch": "Hulls",
+      "tier": 4,
+      "grid_pos": { "col": 4, "row": 3 },
+      "research_cost": 1500,
+      "description": "Unlocks massive Dreadnought flagship frames built to anchor decisive fleet engagements.",
+      "prerequisites": ["tech_hull_cruiser", "tech_utility_thruster_2"],
+      "unlocks": {
+        "hulls": ["hull_dreadnought"],
+        "components": [],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_kinetic_1",
+      "code": "WPN-K1",
+      "name": "Linear Mass Accelerators",
+      "branch": "Weapons",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 4 },
+      "research_cost": 100,
+      "description": "Deploys electromagnetic railgun batteries that overload deflector shields with minimal thermal buildup.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_kinetic_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_beam_1",
+      "code": "WPN-B1",
+      "name": "Coherent Pulse Optics",
+      "branch": "Weapons",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 5 },
+      "research_cost": 140,
+      "description": "Focuses high-energy laser pulses capable of vaporizing heavy composite armor plating.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_beam_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_missile_1",
+      "code": "WPN-M1",
+      "name": "Subspace-Guided Torpedoes",
+      "branch": "Weapons",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 6 },
+      "research_cost": 140,
+      "description": "Equips warships with long-range guided warheads effective against unscreened hulls.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_missile_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_kinetic_2",
+      "code": "WPN-K2",
+      "name": "Dual-Coil Hypervelocity Gauss",
+      "branch": "Weapons",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 4 },
+      "research_cost": 550,
+      "description": "Upgrades kinetic ordnance to heavy twin-rail batteries with extended engagement range.",
+      "prerequisites": ["tech_weapon_kinetic_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_kinetic_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_beam_2",
+      "code": "WPN-B2",
+      "name": "Graviton Beam Focusing",
+      "branch": "Weapons",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 5 },
+      "research_cost": 620,
+      "description": "Channels extreme-output graviton lances that carve through capital armor but demand cryogenic cooling.",
+      "prerequisites": ["tech_weapon_beam_1", "tech_utility_radiator_2"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_beam_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_weapon_missile_2",
+      "code": "WPN-M2",
+      "name": "MIRV Swarm Munitions",
+      "branch": "Weapons",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 6 },
+      "research_cost": 580,
+      "description": "Launches multi-warhead saturation salvos engineered to breach dense point-defense networks.",
+      "prerequisites": ["tech_weapon_missile_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_weapon_missile_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_armor_1",
+      "code": "DEF-A1",
+      "name": "Titanium-Ceramic Laminates",
+      "branch": "Systems",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 7 },
+      "research_cost": 100,
+      "description": "Provides passive structural armor plating with zero reactor draw at the expense of hull mass.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_armor_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_shield_1",
+      "code": "DEF-S1",
+      "name": "Harmonic Deflector Fields",
+      "branch": "Systems",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 8 },
+      "research_cost": 150,
+      "description": "Generates self-recharging electromagnetic barriers that disperse incoming beam weapons.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_shield_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_pd_1",
+      "code": "DEF-P1",
+      "name": "Automated Flak Tracking",
+      "branch": "Systems",
+      "tier": 1,
+      "grid_pos": { "col": 1, "row": 9 },
+      "research_cost": 130,
+      "description": "Installs rapid-tracking point-defense turrets to intercept hostile missiles prior to impact.",
+      "prerequisites": [],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_pd_1"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_utility_reactor_2",
+      "code": "UTL-R2",
+      "name": "Antimatter Containment Cores",
+      "branch": "Systems",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 7 },
+      "research_cost": 360,
+      "description": "Delivers high-density reactor power required to sustain heavy beam emitters and harmonic shields.",
+      "prerequisites": ["tech_hull_corvette"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_util_reactor_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_utility_radiator_2",
+      "code": "UTL-C2",
+      "name": "Cryo-Phase Heat Exchangers",
+      "branch": "Systems",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 8 },
+      "research_cost": 320,
+      "description": "Rapidly vents extreme weapon thermal loads to prevent combat throttling during prolonged fire.",
+      "prerequisites": ["tech_hull_corvette"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_util_radiator_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_utility_thruster_2",
+      "code": "UTL-T2",
+      "name": "Magnetic Fusion Torch Drives",
+      "branch": "Systems",
+      "tier": 2,
+      "grid_pos": { "col": 2, "row": 9 },
+      "research_cost": 340,
+      "description": "Generates high propulsion thrust to offset heavy armor mass on Cruiser and Dreadnought hulls.",
+      "prerequisites": ["tech_hull_corvette"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_util_thruster_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_armor_2",
+      "code": "DEF-A2",
+      "name": "Neutronium Ablative Matrix",
+      "branch": "Systems",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 7 },
+      "research_cost": 520,
+      "description": "Ultra-dense reactive plating engineered to absorb heavy kinetic impacts and dissipate thermal energy.",
+      "prerequisites": ["tech_defense_armor_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_armor_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_shield_2",
+      "code": "DEF-S2",
+      "name": "Aegis Multi-Layered Barriers",
+      "branch": "Systems",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 8 },
+      "research_cost": 580,
+      "description": "Projects high-capacity harmonic barriers capable of withstanding sustained capital energy fire.",
+      "prerequisites": ["tech_defense_shield_1", "tech_utility_reactor_2"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_shield_2"],
+        "modifiers": {}
+      }
+    },
+    {
+      "id": "tech_defense_pd_2",
+      "code": "DEF-P2",
+      "name": "Networked Laser Interceptors",
+      "branch": "Systems",
+      "tier": 3,
+      "grid_pos": { "col": 3, "row": 9 },
+      "research_cost": 500,
+      "description": "Replaces kinetic flak with precision point-defense lasers capable of neutralizing swarm missile salvos.",
+      "prerequisites": ["tech_defense_pd_1"],
+      "unlocks": {
+        "hulls": [],
+        "components": ["comp_defense_pd_2"],
+        "modifiers": {}
+      }
+    }
+  ]
+}
+

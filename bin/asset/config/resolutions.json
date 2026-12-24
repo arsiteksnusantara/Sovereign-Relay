@@ -1,0 +1,156 @@
+{
+  "resolutions": [
+    {
+      "id": "res_free_trade_corridors",
+      "code": "SEN-01",
+      "title": "Subspace Free Trade Corridors",
+      "description": "Standardizes interstellar tariff protocols across commercial relay lanes, boosting imperial credit revenues at the cost of minor bureaucratic graft.",
+      "category": "ECONOMY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "credits_mult": 1.15,
+        "corruption_drift": 0.5
+      }
+    },
+    {
+      "id": "res_naval_arms_limitation",
+      "code": "SEN-02",
+      "title": "Sector Naval Arms Limitation",
+      "description": "Imposes fleet tonnage taxes across all signatory factions while redirecting excess docking budgets toward orbital bastion fortifications.",
+      "category": "MILITARY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "ship_maintenance_mult": 1.25,
+        "orbital_defense_mult": 1.25
+      }
+    },
+    {
+      "id": "res_relay_subsidy_accord",
+      "code": "SEN-03",
+      "title": "Subspace Relay Subsidy Accord",
+      "description": "Pools senate treasury reserves to subsidize beacon carrier maintenance and soften administrative drift in high-latency frontier worlds.",
+      "category": "INFRASTRUCTURE",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "relay_maintenance_mult": 0.65,
+        "latency_penalty_mult": 0.75
+      }
+    },
+    {
+      "id": "res_industrial_mobilization",
+      "code": "SEN-04",
+      "title": "Pan-Sector Foundry Quotas",
+      "description": "Mandates heavy orbital strip-mining and alloy refining across member worlds, accelerating shipyard supply lines while straining governor morale.",
+      "category": "ECONOMY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "alloy_mult": 1.20,
+        "loyalty_drift": -0.8
+      }
+    },
+    {
+      "id": "res_scientific_consortium",
+      "code": "SEN-05",
+      "title": "Galactic Scientific Consortium",
+      "description": "Establishes cross-border telemetry sharing between deep-space observatories and universities, elevating research output across the sector.",
+      "category": "SCIENCE",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "research_mult": 1.20,
+        "credits_mult": 0.95
+      }
+    },
+    {
+      "id": "res_imperial_anticorruption_charter",
+      "code": "SEN-06",
+      "title": "Imperial Anti-Corruption Charter",
+      "description": "Deploys independent senate auditors to inspect provincial ledgers, sharply curbing corruption growth and reinforcing executive loyalty.",
+      "category": "GOVERNANCE",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "corruption_mult": 0.60,
+        "corruption_drift": -1.0,
+        "loyalty_drift": 0.8
+      }
+    },
+    {
+      "id": "res_ordnance_deregulation",
+      "code": "SEN-07",
+      "title": "Heavy Ordnance Deregulation",
+      "description": "Lifts kinetic and directed-energy yield caps on warship hardpoints, increasing fleet lethality while escalating vessel upkeep.",
+      "category": "MILITARY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "weapon_damage_mult": 1.15,
+        "ship_maintenance_mult": 1.15
+      }
+    },
+    {
+      "id": "res_defensive_shield_standard",
+      "code": "SEN-08",
+      "title": "Unified Deflector & Plating Standard",
+      "description": "Shares harmonic shield modulation and composite bulkhead schematics to improve survivability across all patrol and defense squadrons.",
+      "category": "MILITARY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "shield_mult": 1.15,
+        "armor_mult": 1.10
+      }
+    },
+    {
+      "id": "res_diplomatic_leverage_act",
+      "code": "SEN-09",
+      "title": "Expanded Diplomatic Secretariat",
+      "description": "Expands envoy allocations and back-channel legislative bureaus, increasing political leverage generation for every active faction.",
+      "category": "DIPLOMACY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "leverage_per_turn": 4,
+        "loyalty_drift": 0.5
+      }
+    },
+    {
+      "id": "res_austerity_fleet_charter",
+      "code": "SEN-10",
+      "title": "Logistics Rationalization Charter",
+      "description": "Consolidates drydock supply contracts to slash ongoing fleet maintenance expenses, though slowing theoretical research funding.",
+      "category": "ECONOMY",
+      "status": "UPCOMING",
+      "proposed_turn": 0,
+      "enacted_turn": 0,
+      "expires_turn": 0,
+      "effects": {
+        "ship_maintenance_mult": 0.80,
+        "research_mult": 0.90
+      }
+    }
+  ]
+}
+
